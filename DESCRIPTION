@@ -19,4 +19,7 @@ Imports :
     shape,
     dplyr,
     stringr,
-    nortest
+    nortest,
+    ggplot2,
+    httr2,
+    magick
