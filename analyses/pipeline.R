@@ -1,5 +1,6 @@
 library(targets)
 library(tarchetypes)
+library(ggplot2)
 
 tar_source()
 
@@ -33,5 +34,14 @@ list(
   tar_target(
     sample_file_latin,
     sample_data1 |> dplyr::left_join(identifiants_data, by = "cd_ref")
+  ),
+
+  #Histo species
+  tar_target(
+    histo_species,
+    ggplot2::ggplot(sample_file_latin, aes(x = species)) + 
+      ggplot2::geom_bar()+
+      ggplot2::labs(x = "espèces", y = "nb indiv") + ggplot2:
+      ggplot2::theme_minimal()
   )
 )
