@@ -1,4 +1,4 @@
-pacman::p_load(sf,raster,shape,dplyr,stringr,nortest) #,rgdal
+#pacman::p_load(sf,raster,shape,dplyr,stringr,nortest) #,rgdal
 
 # Définir dossier de travail
 setwd("C:/CBNSA/Y_formations/Formation_CESAB_2026/projet_JDD_RD")
