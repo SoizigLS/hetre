@@ -4,14 +4,18 @@
 ######## Charger les packages : #######
 pacman::p_load(sf,raster,shape,dplyr,stringr,nortest) #,rgdal
 
-# Définir dossier de travail
-setwd("C:/CBNSA/Y_formations/Formation_CESAB_2026/projet_JDD_RD")
-
+# Définir chemin d'accès
+chemin1 <- file.path("data_hetre", "samples_hetre.csv")
+data <- read.csv(here::here(chemin1))
+View(data)
 
 #### Générer les shapefiles de espèces à partir des "samples.csv"
-samples<-read.csv("C:/CBNSA/Y_formations/Formation_CESAB_2026/projet_JDD_RD/samples_hetre.csv", header=T) # charger les points XY de l'espèce depuis le fichier "samples.csv"
-d<-samples %>% distinct(species) # dataframe avec suppression des doublons pour les espèces
-listD<-d$species # liste des espèces depuis le fichier "samples.csv"
+samples <- data # charger les points XY de l'espèce depuis le fichier "samples.csv"
+summary(samples)
+samples
+
+d <- samples %>% distinct(species) # dataframe avec suppression des doublons pour les espèces
+listD <- d$species # liste des espèces depuis le fichier "samples.csv"
 dir.create("C:/CBNSA/Y_formations/Formation_CESAB_2026/projet_JDD_RD/shp_esp", recursive = TRUE)
 setwd("C:/CBNSA/Y_formations/Formation_CESAB_2026/projet_JDD_RD/shp_esp") # Définir dossier de stockage des shapefiles des espèces
 
@@ -24,8 +28,10 @@ st_write(map, paste("points_",listD[i],".shp", sep = ""), driver="ESRI Shapefile
 
 
 ### Générer un tableau noms_espèces et cd_ref
-Convert <- read.csv2("C:/CBNSA/Y_formations/Formation_CESAB_2026/projet_JDD_RD/cdref_vers_latin_tot.csv")
-head(Convert)
+chemin2 <- file.path("data_hetre", "cdref_vers_latin_tot.csv")
+convert <- read.csv2(here::here(chemin2))
+
+head(convert)
 df_noms <- character()
 for (i in 1:length(listD)){
 nom_esp = Convert$species[Convert$cd_ref == listD[i]]
