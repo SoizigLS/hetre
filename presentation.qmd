@@ -1,0 +1,9 @@
+---
+title: "Hetre ou ne pas hetre"
+author: Rémi, Mélanie, Soizig, Maude
+format: 
+  html:
+    embed-resources: true
+editor: source
+---
+
