@@ -1,0 +1,13 @@
+name|type|parent|branches|progress
+identifiants_file|stem|identifiants_file|0|dispatched
+identifiants_file|stem|identifiants_file|0|completed
+samples_file|stem|samples_file|0|dispatched
+samples_file|stem|samples_file|0|completed
+identifiants_data|stem|identifiants_data|0|dispatched
+identifiants_data|stem|identifiants_data|0|completed
+samples_data|stem|samples_data|0|dispatched
+samples_data|stem|samples_data|0|completed
+sample_data1|stem|sample_data1|0|dispatched
+sample_data1|stem|sample_data1|0|completed
+sample_file_latin|stem|sample_file_latin|0|dispatched
+sample_file_latin|stem|sample_file_latin|0|completed
