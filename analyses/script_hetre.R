@@ -16,8 +16,8 @@ samples
 
 d <- samples %>% distinct(species) # dataframe avec suppression des doublons pour les espèces
 listD <- d$species # liste des espèces depuis le fichier "samples.csv"
-dir.create(here::here("output", "shp_esp", recursive = TRUE))
-cheminx <- file.path("data_hetre", "output", "shp_esp")# Définir dossier de stockage des shapefiles des espèces
+dir.create(here::here("outputs/shp_esp", recursive = TRUE))
+cheminx <- file.path("outputs/shp_esp")# Définir dossier de stockage des shapefiles des espèces
 
 for (i in 1:length(listD)){
 s <- samples %>% filter(species == listD[i]) # sélectionne les lignes correspondant à l'espèce dans le dataframe
