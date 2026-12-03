@@ -9,19 +9,22 @@ list(
   tar_target(
     name = samples_file, 
     "data_hetre/samples_hetre.csv",
-    format = "file"
-  ),
+    format = "file"),
 
     tar_target(
     name = identifiants_file, 
     "data_hetre/cdref_vers_latin_tot.csv",
-    format = "file"
-  ),
+    format = "file"),
   
   
   #read.R
   tar_target(samples_data, read_samples(samples_file)), 
-  tar_target(identifiants_data, read_identifiants(identifiants_file))
+  tar_target(identifiants_data, read_identifiants(identifiants_file)),
   
-  #transform.R  --> SOIZIG
-  tar_target(..., func(samples_data))
+  # I changed the colomns name from sample file
+tar_target(sample_data1, samples_data |> dplyr::select(cd_ref=species, dd_long="dd long", dd_lat="dd lat")),
+  
+  # I join the two tables
+tar_target(sample_file_latin, sample_data1 |> dplyr::left_join(identifiants_data, by="cd_ref"))
+
+)
