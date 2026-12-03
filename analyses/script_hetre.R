@@ -5,8 +5,8 @@
 pacman::p_load(sf,raster,shape,dplyr,stringr,nortest) #,rgdal
 
 # Définir chemin d'accès
-chemin <- file.path("data_hetre", "samples_hetre.csv")
-data <- read.csv(here::here(chemin))
+chemin1 <- file.path("data_hetre", "samples_hetre.csv")
+data <- read.csv(here::here(chemin1))
 View(data)
 
 #### Générer les shapefiles de espèces à partir des "samples.csv"
@@ -28,8 +28,10 @@ st_write(map, paste("points_",listD[i],".shp", sep = ""), driver="ESRI Shapefile
 
 
 ### Générer un tableau noms_espèces et cd_ref
-Convert <- read.csv2("C:/CBNSA/Y_formations/Formation_CESAB_2026/projet_JDD_RD/cdref_vers_latin_tot.csv")
-head(Convert)
+chemin2 <- file.path("data_hetre", "cdref_vers_latin_tot.csv")
+convert <- read.csv2(here::here(chemin2))
+
+head(convert)
 df_noms <- character()
 for (i in 1:length(listD)){
 nom_esp = Convert$species[Convert$cd_ref == listD[i]]
