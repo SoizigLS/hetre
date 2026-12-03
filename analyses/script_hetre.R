@@ -5,8 +5,10 @@
 pacman::p_load(sf,raster,shape,dplyr,stringr,nortest) #,rgdal
 
 # Définir dossier de travail
-chemin <- file.path("hetre", "data_hetre", "samples_hetre.csv")
+chemin <- file.path("data_hetre", "samples_hetre.csv")
 data <- read.csv(here::here(chemin))
+View(data)
+
 
 #### Générer les shapefiles de espèces à partir des "samples.csv"
 samples<-read.csv("C:/CBNSA/Y_formations/Formation_CESAB_2026/projet_JDD_RD/samples_hetre.csv", header=T) # charger les points XY de l'espèce depuis le fichier "samples.csv"
