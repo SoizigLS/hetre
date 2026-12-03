@@ -6,7 +6,7 @@
 # Setup project ----
 
 ## Install packages ----
-#pak::local_install_deps()
+pak::local_install_deps()
 #renv::install()
 
 ## Load packages & functions ----
@@ -16,16 +16,14 @@
 ## Download raw data ----
 #source(here::here("analyses", "download-data.R"))
 
-## Render Quarto document ----
-#targets::tar_make()
+## Config targets ----
+targets::tar_config_set(
+  store = "outputs/pipeline/",
+  script = "analyses/pipeline.R"
+)
 
 ## Pipeline
-#targets::tar_config_set(
-#  store = "outputs/pipeline/",
-#  script = "analyses/pipeline.R"
-#)
+targets::tar_make()
 
-#targets::tar_make()
-
-#targets::tar_visnetwork()
+targets::tar_visnetwork()
 
