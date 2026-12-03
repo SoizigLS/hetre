@@ -5,7 +5,7 @@ GPL-3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://chooseal
 
 
 > [!IMPORTANT]  
-> This project is held as the final excercise of the CESAB formation
+> This project is held as the final excercise of the CESAB formation on reproductibility research
 > [Reproducible Research in Computational Ecology](https://rdatatoolbox.github.io).
 
 
