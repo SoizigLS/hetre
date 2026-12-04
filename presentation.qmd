@@ -9,22 +9,36 @@ date: "2026/12/04"
 format: 
   revealjs:
     theme: beige
-  html:
     embed-resources: true
 ---
 
 ## Contexte
 
+::: {.columns}
+
+::: {.column width="50%"}
 ::: fragment
-- Phytosociologie : étudier les communautés végétales et leurs relations avec leur milieu.
+- Etudier deux espèces végétales et leurs relations avec leur milieu.
 :::
 
 ::: fragment
-- Comment sont distribuées les espèces végétales en Nouvelle-Aquitaine en fonction des conditions abiotiques ?
+- Comment sont distribuées ces espèces végétales en Nouvelle-Aquitaine en fonction des conditions abiotiques ?
 :::
+:::
+
+::: {.column width="50%"}
+::: fragment
+![](images/planche_hetre.png){height=600}
+:::
+:::
+:::
+
 
 ## Sujets d'étude
+
 - Deux exemples : une espèce commune, le hêtre - ***Fagus sylvatica (L.)*** et une espèce rare la littorelle à une fleur - ***Littorella uniflora (L.) Asch.***
+
+::: {.columns}
 
 ::: {.column width="60%"}
 ![*Fagus sylvatica*](images/foret_brouillard.png){height=300}
@@ -33,20 +47,38 @@ format:
 ::: {.column width="40%"}
 ![*Littorella uniflora*](images/littorelle_picture2.png){height=300}
 :::
+:::
 
 
 ## Objectifs
-- Variables environnementales qui déterminent la répartition de chaque espèce.
+
+::: {.columns}
+::: {.column width="60%"}
+- Examen des gammes d'affinité de ces 2 espèces pour 2 variables environnementales :
+
+- présence de zones humides
+- température moyenne
+:::
+
+::: {.column width="40%"}
+![](images/foret_hetre.jpg){height=500}
+:::
+:::
+
 
 ## Résultats
-![Individus dénombrés pour chaque espèces](images/histo_species.png)
-
+- Nombre d'individus de chaque espèce
+![Individus dénombrés pour chaque espèces](images/histo_species.png){height=500}
 
 ## Répartition des 2 espèces en Nouvelle-Aquitaine
+
 ![](images/map_species.png)
 
 
 ## Présence de zones humides
+
+::: {.columns}
+
 ::: {.column width="50%"}
 ::: fragment
 - Hetre
@@ -60,8 +92,12 @@ format:
 ![](images/zones_humides_littorelle.png)
 :::
 :::
+:::
 
 ## Température moyenne
+
+::: {.columns}
+
 :::{.column width="50%"}
 ::: fragment
 - Hetre
@@ -75,6 +111,19 @@ format:
 ![](images/temp_moy_littorelle.png)
 :::
 :::
+:::
+
+
+## The pipeline
+
+```{r}
+#| label: 'pipeline'
+#| echo: false
+
+## Barplot ----
+targets::tar_glimpse(targets_only = FALSE)
+```
 
 ## ~~Beaucoup de~~ Quelques conflits
-![](images/slalom.png){width="180%"}
+Git et Quarto c'est chaud
+![](images/slalom.png){height=500}
