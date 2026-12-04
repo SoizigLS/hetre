@@ -44,6 +44,7 @@ list(
     ggplot2::ggplot(sample_file_latin, ggplot2::aes(x = species)) +
       ggplot2::geom_bar() +
       ggplot2::labs(x = "espèces", y = "nb indiv") +
+      ggplot2::aes(fill = species)+
       ggplot2::theme_minimal()
   ),
   tar_target(
