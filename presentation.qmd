@@ -16,17 +16,17 @@ format:
 
 ::: {.column width="50%"}
 ::: fragment
-- Etudier les communautés végétales et leurs relations avec leur milieu.
+- Etudier deux espèces végétales et leurs relations avec leur milieu.
 :::
 
 ::: fragment
-- Comment sont distribuées les espèces végétales en Nouvelle-Aquitaine en fonction des conditions abiotiques ?
+- Comment sont distribuées ces espèces végétales en Nouvelle-Aquitaine en fonction des conditions abiotiques ?
 :::
 :::
 
 ::: {.column width="50%"}
 ::: fragment
-![](images/planche_hetre.png){height=300}
+![](images/planche_hetre.png){height=600}
 :::
 :::
 
@@ -46,15 +46,25 @@ format:
 
 
 ## Objectifs
-- Variables environnementales qui déterminent la répartition de chaque espèce.
+
+::: {.column width="60%"}
+- Examen des gammes d'affinité de ces 2 espèces pour 2 variables environnementales :
+
+- présence de zones humides
+- température moyenne
+:::
+
+::: {.column width="40%"}
+![](images/foret_hetre.jpg){height=500}
+:::
+
 
 ## Résultats
 - Nombre d'individus de chaque espèce
-![Individus dénombrés pour chaque espèces](images/histo_species.png)
-:::
-:::
+![Individus dénombrés pour chaque espèces](images/histo_species.png){height=500}
 
 # Répartition des 2 espèces en Nouvelle-Aquitaine
+
 ![](images/map_species.png)
 
 
@@ -89,4 +99,5 @@ format:
 :::
 
 ## ~~Beaucoup de~~ Quelques conflits
+Git et Quarto c'est chaud
 ![](images/slalom.png){width="180%"}
