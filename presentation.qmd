@@ -9,21 +9,20 @@ date: "2026/12/04"
 format: 
   revealjs:
     theme: beige
-  html:
     embed-resources: true
 ---
 
 ## Contexte
 
 ::: fragment
-- Phytosociologie : étudier les communautés végétales et leurs relations avec leur milieu.
+- Etudier les communautés végétales et leurs relations avec leur milieu.
 :::
 
 ::: fragment
 - Comment sont distribuées les espèces végétales en Nouvelle-Aquitaine en fonction des conditions abiotiques ?
 :::
 
-## Contexte
+## Contexte {.smaller}
 
 - Deux exemples : une espèce commune, le hêtre - Fagus sylvatica (L.) et une espèce rare la littorelle à une fleur - Littorella uniflora (L.) Asch.
 
@@ -32,11 +31,11 @@ format:
 ::: {.column width="60%"}
 
 
-![*Fagus sylvatica*](images/foret_brouillard.png){#fig-brouillard}
+![*Fagus sylvatica*](images/foret_brouillard.png){height=400}
 :::
 
 ::: {.column width="40%"}
-![*Littorella uniflora*](images/littorelle_picture2.png){#fig-littorelle}
+![*Littorella uniflora*](images/littorelle_picture2.png){height=400}
 :::
 
 ::::
