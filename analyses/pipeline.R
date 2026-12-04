@@ -47,6 +47,12 @@ list(
       ggplot2::theme_minimal()
   ),
 
+  # Carte coord
+  tar_target(
+    name = map_species, 
+    map_coord(sample_file_latin, dd_long, dd_lat)
+  ),
+
   # Créer une liste des espèces contenues dans le csv
   tar_target(name = List_sp, make_List_sp(samples_data)),
 
