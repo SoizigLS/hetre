@@ -23,7 +23,7 @@
 
     # Construire le chemin de destination
     output_file <- file.path(
-      here::here ("figures/images"),
+      here::here ("images"),
       paste0(filename, ".png")
     )
 
