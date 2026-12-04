@@ -6,22 +6,20 @@ tar_source()
 
 list(
   # vérifier les data
-  tar_target(
-    name = samples_file,
-    "data_hetre/samples_hetre.csv",
+  tar_target(samples_file, 
+    readr::read_csv("data_hetre/cdref_vers_latin_tot.csv"),
     format = "file"
   ),
 
   tar_target(
     name = identifiants_file,
-    "data_hetre/cdref_vers_latin_tot.csv",
+    readr::read_csv("data_hetre/samples_hetre.csv"),
     format = "file"
   ),
 
   #read.R
   tar_target(samples_data, read_samples(samples_file)),
-  tar_target(identifiants_data, read_identifiants(identifiants_file))
-  ,
+  tar_target(identifiants_data, read_identifiants(identifiants_file)),
 
   # I changed the colomns name from sample file
   tar_target(
