@@ -15,7 +15,7 @@ list(
 
   tar_target(
     name = identifiants_file,
-    "data_hetre/cdref_vers_latin_tot.csv",
+    readr::read_csv("data_hetre/samples_hetre.csv"),
     format = "file"
   ),
 
