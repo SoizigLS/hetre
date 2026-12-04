@@ -23,42 +23,58 @@ format:
 - Comment sont distribuées les espèces végétales en Nouvelle-Aquitaine en fonction des conditions abiotiques ?
 :::
 
-## Contexte
-
-- Deux exemples : une espèce commune, le hêtre - Fagus sylvatica (L.) et une espèce rare la littorelle à une fleur - Littorella uniflora (L.) Asch.
-
-:::: {.columns}
+## Sujets d'étude
+- Deux exemples : une espèce commune, le hêtre - ***Fagus sylvatica (L.)*** et une espèce rare la littorelle à une fleur - ***Littorella uniflora (L.) Asch.***
 
 ::: {.column width="60%"}
-
-
-![*Fagus sylvatica*](images/foret_brouillard.png){#fig-brouillard}
+![*Fagus sylvatica*](images/foret_brouillard.png){height=300}
 :::
 
 ::: {.column width="40%"}
-![*Littorella uniflora*](images/littorelle_picture2.png){#fig-littorelle}
+![*Littorella uniflora*](images/littorelle_picture2.png){height=300}
 :::
 
-::::
 
-Nos deux espèces
+## Objectifs
+- Variables environnementales qui déterminent la répartition de chaque espèce.
 
-## Que prévoyions-nous de faire ?
+## Résultats
+![Individus dénombrés pour chaque espèces](images/histo_species.png)
 
-- Une belle courbe gaussienne
 
-## Qu'avons-nous vraiment fait ?
+## Répartition des 2 espèces en Nouvelle-Aquitaine
+![](images/map_species.png)
 
-:::: {.columns}
 
+## Présence de zones humides
 ::: {.column width="50%"}
-- ~~Beaucoup de~~ Quelques conflits
+::: fragment
+- Hetre
+![](images/zones_humides_hetre.png)
+::: 
+:::
 
+:::{.column width="50%"}
+::: fragment
+- Littorelle
+![](images/zones_humides_littorelle.png)
+:::
+:::
+
+## Température moyenne
+:::{.column width="50%"}
+::: fragment
+- Hetre
+![](images/temp_moy_hetre.png)
+:::
+:::
+
+:::{.column width="50%"}
+::: fragment
+- Littorelle
+![](images/temp_moy_littorelle.png)
+:::
+:::
+
+## ~~Beaucoup de~~ Quelques conflits
 ![](images/slalom.png){width="180%"}
-:::
-
-::: {.column width="50%"}
-- Un histogramme
-:::
-
-::::
