@@ -34,7 +34,7 @@ format:
 
 ## Sujets d'étude
 
-- Deux exemples : une espèce commune, le hêtre - Fagus sylvatica (L.) et une espèce rare la littorelle à une fleur - Littorella uniflora (L.) Asch.
+- Deux exemples : une espèce commune, le hêtre - ***Fagus sylvatica (L.)*** et une espèce rare la littorelle à une fleur - ***Littorella uniflora (L.) Asch.***
 
 ::: {.column width="60%"}
 ![*Fagus sylvatica*](images/foret_brouillard.png){height=300}
@@ -49,22 +49,12 @@ format:
 - Variables environnementales qui déterminent la répartition de chaque espèce.
 
 ## Résultats
-
-::: {.column width="50%"}
-::: fragment
-- ~~Beaucoup de~~ Quelques conflits
-![](images/slalom.png){width="180%"}
-:::
-:::
-
-::: {.column width="50%"}
-::: fragment
 - Nombre d'individus de chaque espèce
 ![Individus dénombrés pour chaque espèces](images/histo_species.png)
 :::
 :::
 
-## Répartition des 2 espèces en Nouvelle-Aquitaine
+# Répartition des 2 espèces en Nouvelle-Aquitaine
 ![](images/map_species.png)
 
 
@@ -97,3 +87,6 @@ format:
 ![](images/temp_moy_littorelle.png)
 :::
 :::
+
+## ~~Beaucoup de~~ Quelques conflits
+![](images/slalom.png){width="180%"}
