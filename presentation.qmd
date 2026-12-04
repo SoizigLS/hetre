@@ -14,6 +14,8 @@ format:
 
 ## Contexte
 
+::: {.columns}
+
 ::: {.column width="50%"}
 ::: fragment
 - Etudier les communautés végétales et leurs relations avec leur milieu.
@@ -29,12 +31,14 @@ format:
 ![](images/planche_hetre.png){height=300}
 :::
 :::
-
+:::
 
 
 ## Sujets d'étude
 
 - Deux exemples : une espèce commune, le hêtre - ***Fagus sylvatica (L.)*** et une espèce rare la littorelle à une fleur - ***Littorella uniflora (L.) Asch.***
+
+::: {.columns}
 
 ::: {.column width="60%"}
 ![*Fagus sylvatica*](images/foret_brouillard.png){height=300}
@@ -42,6 +46,7 @@ format:
 
 ::: {.column width="40%"}
 ![*Littorella uniflora*](images/littorelle_picture2.png){height=300}
+:::
 :::
 
 
@@ -51,14 +56,16 @@ format:
 ## Résultats
 - Nombre d'individus de chaque espèce
 ![Individus dénombrés pour chaque espèces](images/histo_species.png)
-:::
-:::
+
 
 # Répartition des 2 espèces en Nouvelle-Aquitaine
 ![](images/map_species.png)
 
 
 ## Présence de zones humides
+
+::: {.columns}
+
 ::: {.column width="50%"}
 ::: fragment
 - Hetre
@@ -72,8 +79,12 @@ format:
 ![](images/zones_humides_littorelle.png)
 :::
 :::
+:::
 
 ## Température moyenne
+
+::: {.columns}
+
 :::{.column width="50%"}
 ::: fragment
 - Hetre
@@ -87,6 +98,20 @@ format:
 ![](images/temp_moy_littorelle.png)
 :::
 :::
+:::
+
+
+## The pipeline
+
+```{r}
+#| label: 'pipeline'
+#| echo: false
+
+## Barplot ----
+targets::tar_glimpse(targets_only = FALSE)
+```
 
 ## ~~Beaucoup de~~ Quelques conflits
+
+
 ![](images/slalom.png){width="180%"}
