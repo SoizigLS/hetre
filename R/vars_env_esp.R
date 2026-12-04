@@ -227,3 +227,78 @@ make_pdf_hist_var_env <- function(List_sp, vars_env_esp) {
     dev.off()
   }
 }
+
+
+# png(file="C:/Datamentor/R-tutorial/saving_plot2.png",
+# width=600, height=350)
+# hist(Temperature, col="gold")
+# dev.off()
+
+### Images png pour une variable choisie pour chaque espèce ###
+make_png_hist_var_env <- function(List_sp, vars_env_esp) {
+  dir.create(here::here("outputs", "png_hist_vars_env"), recursive = TRUE)
+  for (j in 1:length(List_sp)) {
+    vars_env <- read.csv2(
+      here::here(
+        "outputs",
+        "vars_env_esp",
+        paste("vars_env_", List_sp[j], ".csv", sep = "")
+      ),
+      header = T
+    )
+    v <- vars_env[-c(1)] # supprimer la 1ère colonne inutile avec les id
+
+    for (i in colnames(v)) {
+      y <- subset(v, select = i)
+      z <- y[!is.na(y)]
+
+      png(
+        file = here::here(
+          "outputs",
+          "png_hist_vars_env",
+          paste("hist_varsEnv_", List_sp[j], "_", i, ".png", sep = "")
+        )
+      )
+
+      #### histogramme des valeurs de présence de l'espèce pour la variable env
+      hist(
+        z,
+        breaks = 100,
+        xlab = colnames(y),
+        main = paste("taxrefV13_", List_sp[j], sep = ""), # cdref espèce
+        cex.main = 1.2 # titre de la carte avec le nom latin de l'espece qui correspond au cdref
+      )
+
+      #### mode de la kernel density
+      density_estimate <- density(z, na.rm = TRUE) # récupérer les valeurs de la fonction densité
+      lines(density_estimate, lwd = 2)
+
+      mode_val <- density_estimate$x[which.max(density_estimate$y)] # récupérer le mode de la densité
+      abline(v = mode_val, col = "black", lwd = 2) # ajouter une ligne verticale sur le graphe à la valeur du mode
+
+      #### médiane
+      med <- median(z, na.rm = TRUE)
+      abline(v = med, col = "red", lwd = 2) # ajouter une ligne verticale sur le graphe à la valeur du mode
+
+      #### moyenne
+      moy <- mean(z, na.rm = TRUE)
+      abline(v = moy, col = "blue", lwd = 2) # ajouter une ligne verticale sur le graphe à la valeur du mode
+
+      #### percentiles (données avérées)
+      perc <- unname(quantile(z, probs = seq(0, 1, 1 / 100), na.rm = TRUE)) # Percentiles
+      p5 <- perc[6] # valeur à 5%
+      p95 <- perc[96] # valeur à 95%
+
+      abline(v = perc[6], col = "green", lwd = 2, lty = 2) # ajouter une ligne verticale sur le graphe à la valeur 5%
+      abline(v = perc[96], col = "green", lwd = 2, lty = 2) # ajouter une ligne verticale sur le graphe à la valeur 95%
+
+      #### modèle linéaire et intervalle à 95% (
+      PI <- predict(lm(z ~ 1), interval = "predict")
+      abline(v = PI[1, 2], col = "orange", lwd = 2, lty = 2) # ajouter une ligne verticale sur le graphe à la valeur lwr
+      abline(v = PI[1, 3], col = "orange", lwd = 2, lty = 2) # ajouter une ligne verticale sur le graphe à la valeur upr
+      amplT <- PI[1, 3] - PI[1, 2]
+
+      dev.off()
+    }
+  }
+}

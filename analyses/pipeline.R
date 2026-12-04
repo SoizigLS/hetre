@@ -76,5 +76,8 @@ list(
   tar_target(name = ind_vars_env_esp, make_ind_vars_env_esp(List_sp, vars_env_esp)),
 
   # pdf des histogrammes
-  tar_target(name = pdf_hist_var_env, make_pdf_hist_var_env(List_sp, vars_env_esp))
+  tar_target(name = pdf_hist_var_env, make_pdf_hist_var_env(List_sp, vars_env_esp)),
+
+  # png des histogrammes
+  tar_target(name = png_hist_var_env, make_png_hist_var_env(List_sp, vars_env_esp))
 )
