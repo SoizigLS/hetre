@@ -42,14 +42,49 @@ format:
 ## Résultats
 
 ::: {.column width="50%"}
+::: fragment
 - ~~Beaucoup de~~ Quelques conflits
 ![](images/slalom.png){width="180%"}
 :::
+:::
 
 ::: {.column width="50%"}
+::: fragment
 - Nombre d'individus de chaque espèce
 ![Individus dénombrés pour chaque espèces](images/histo_species.png)
+:::
 :::
 
 ## Répartition des 2 espèces en Nouvelle-Aquitaine
 ![](images/map_species.png)
+
+
+## Présence de zones humides
+::: {.column width="50%"}
+::: fragment
+- Hetre
+![](images/zones_humides_hetre.png)
+::: 
+:::
+
+:::{.column width="50%"}
+::: fragment
+- Littorelle
+![](images/zones_humides_littorelle.png)
+:::
+:::
+
+## Température moyenne
+:::{.column width="50%"}
+::: fragment
+- Hetre
+![](images/temp_moy_hetre.png)
+:::
+:::
+
+:::{.column width="50%"}
+::: fragment
+- Littorelle
+![](images/temp_moy_littorelle.png)
+:::
+:::
