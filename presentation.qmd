@@ -20,18 +20,36 @@ format:
 :::
 
 ::: fragment
-- Comment sont distribuées les espèces végétales en fonction des conditions abiotiques ?
+- Comment sont distribuées les espèces végétales en Nouvelle-Aquitaine en fonction des conditions abiotiques ?
 :::
 
-::: fragment
-- Deux exemples : une espèce commune (le hêtre) et une espèce rare
+## Contexte
+
+- Deux exemples : une espèce commune, le hêtre - Fagus sylvatica (L.) et une espèce rare la littorelle à une fleur - Littorella uniflora (L.) Asch.
+
+:::: {.columns}
+
+::: {.column width="60%"}
+
+
+![*Fagus sylvatica*](images/foret_brouillard.png){#fig-brouillard}
 :::
+
+::: {.column width="40%"}
+![*Littorella uniflora*](images/littorelle_picture2.png){#fig-littorelle}
+:::
+
+::::
+
+Nos deux espèces
 
 ## Que prévoyions-nous de faire ?
 
 - Une belle courbe gaussienne
 
 ## Qu'avons-nous vraiment fait ?
+
+:::: {.columns}
 
 ::: {.column width="50%"}
 - ~~Beaucoup de~~ Quelques conflits
@@ -42,3 +60,5 @@ format:
 ::: {.column width="50%"}
 - Un histogramme
 :::
+
+::::
