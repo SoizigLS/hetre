@@ -1,6 +1,11 @@
 ---
 title: "Hetre ou ne pas hetre"
+title-slide-attributes:
+  data-background-image: images/foret_hetre.jpg
+  data-background-size: cover
+  data-background-opacity: "0.5"
 author: Rémi, Mélanie, Soizig, Maude
+date: "2026/12/04"
 format: 
   revealjs:
     theme: beige
@@ -10,7 +15,30 @@ format:
 
 ## Contexte
 
+::: fragment
+- Phytosociologie : étudier les communautés végétales et leurs relations avec leur milieu.
+:::
 
-## Objectifs
+::: fragment
+- Comment sont distribuées les espèces végétales en fonction des conditions abiotiques ?
+:::
 
-## Ce qu'on a réussi à faire
+::: fragment
+- Deux exemples : une espèce commune (le hêtre) et une espèce rare
+:::
+
+## Que prévoyions-nous de faire ?
+
+- Une belle courbe gaussienne
+
+## Qu'avons-nous vraiment fait ?
+
+::: {.column width="50%"}
+- ~~Beaucoup de~~ Quelques conflits
+
+![](images/slalom.png){width="180%"}
+:::
+
+::: {.column width="50%"}
+- Un histogramme
+:::
