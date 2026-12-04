@@ -22,15 +22,13 @@ format:
 - Comment sont distribuées les espèces végétales en Nouvelle-Aquitaine en fonction des conditions abiotiques ?
 :::
 
-## Contexte {.smaller}
+## Contexte
 
 - Deux exemples : une espèce commune, le hêtre - Fagus sylvatica (L.) et une espèce rare la littorelle à une fleur - Littorella uniflora (L.) Asch.
 
 :::: {.columns}
 
 ::: {.column width="60%"}
-
-
 ![*Fagus sylvatica*](images/foret_brouillard.png){height=400}
 :::
 
@@ -58,6 +56,7 @@ Nos deux espèces
 
 ::: {.column width="50%"}
 - Un histogramme
+
 :::
 
 ::::
