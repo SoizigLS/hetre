@@ -6,8 +6,8 @@
 # Setup project ----
 
 ## Install packages ----
-pak::local_install_deps()
-#renv::install()
+#pak::local_install_deps()
+renv::restore()
 
 ## Load packages & functions ----
 

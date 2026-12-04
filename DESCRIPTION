@@ -22,4 +22,5 @@ Imports :
     nortest,
     ggplot2,
     httr2,
-    magick
+    magick,
+    renv
