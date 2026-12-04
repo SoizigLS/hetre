@@ -24,7 +24,7 @@ format:
 :::
 
 ::: fragment
-- Deux exemples : une espèce commune (le hêtre) et une espèce rare
+- Deux exemples : une espèce commune (le hêtre) et une espèce rare (la littorelle)
 :::
 
 ## Que prévoyions-nous de faire ?
@@ -41,4 +41,5 @@ format:
 
 ::: {.column width="50%"}
 - Un histogramme
+{}
 :::
