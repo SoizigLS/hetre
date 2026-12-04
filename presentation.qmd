@@ -60,10 +60,8 @@ Nos deux espèces
 :::
 
 ::: {.column width="50%"}
-- Un histogramme
-
-=======
+- Nombre d'individus de chaque espèce
+![Individus dénombrés pour chaque espèces](images/histo_species.png)
 :::
 
-::::
 >>>>>>> origin/soizig
