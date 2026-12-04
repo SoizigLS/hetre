@@ -56,8 +56,8 @@ format:
 ::: {.column width="60%"}
 - Examen des gammes d'affinité de ces 2 espèces pour 2 variables environnementales :
 
-- présence de zones humides
-- température moyenne
+  - présence de zones humides
+  - température moyenne
 :::
 
 ::: {.column width="40%"}
