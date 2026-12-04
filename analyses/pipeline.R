@@ -46,11 +46,39 @@ list(
       ggplot2::labs(x = "espèces", y = "nb indiv") +
       ggplot2::theme_minimal()
   ),
+  tar_target(
+    name = histo_png,
+    {
+      ggplot2::ggsave(
+        filename = "images/histo_species.png",
+        plot = histo_species,
+        width = 8,
+        height = 6,
+        dpi = 300
+      )
+      "images/histo_species.png"
+    },
+    format = "file"
+  ),
 
   # Carte coord
   tar_target(
-    name = map_species, 
+    name = map_species,
     map_coord(sample_file_latin, dd_long, dd_lat)
+  ),
+    tar_target(
+    name = map_png,
+    {
+      ggplot2::ggsave(
+        filename = "images/map_species.png",
+        plot = map_species,
+        width = 8,
+        height = 6,
+        dpi = 300
+      )
+      "images/map_species.png"
+    },
+    format = "file"
   ),
 
   # Créer une liste des espèces contenues dans le csv
@@ -64,8 +92,15 @@ list(
   ),
 
   # Lister les rasters disponibles
-  tar_target(name = rasters_files, list.files(here::here("data_hetre", "hetre_10vars"),
-    pattern = "\\.asc$", full.names = TRUE), format = "file"),
+  tar_target(
+    name = rasters_files,
+    list.files(
+      here::here("data_hetre", "hetre_10vars"),
+      pattern = "\\.asc$",
+      full.names = TRUE
+    ),
+    format = "file"
+  ),
 
   # Stack des rasters contenus dans le dossier des vars enviro
   # tar_target(name = stack_r, stack_r()),
@@ -79,8 +114,14 @@ list(
   ),
 
   # Un tableau par espèce avec tous les indices pour toutes les variables
-  tar_target(name = ind_vars_env_esp, make_ind_vars_env_esp(List_sp, vars_env_esp)),
+  tar_target(
+    name = ind_vars_env_esp,
+    make_ind_vars_env_esp(List_sp, vars_env_esp)
+  ),
 
   # pdf des histogrammes
-  tar_target(name = pdf_hist_var_env, make_pdf_hist_var_env(List_sp, vars_env_esp))
+  tar_target(
+    name = pdf_hist_var_env,
+    make_pdf_hist_var_env(List_sp, vars_env_esp)
+  )
 )
