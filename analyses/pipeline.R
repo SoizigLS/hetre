@@ -13,9 +13,11 @@ list(
     format = "file"
   ),
 
+  # vérifier les data
   tar_target(
     name = identifiants_file,
-    readr::read_csv("data_hetre/samples_hetre.csv"),
+    # "data_hetre/samples_hetre.csv",
+    here::here("data_hetre", "cdref_vers_latin_tot.csv"),
     format = "file"
   ),
 
